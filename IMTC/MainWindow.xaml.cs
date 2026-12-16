@@ -19,6 +19,7 @@ namespace IMTC
         public MainWindow()
         {
             InitializeComponent();
+            this.MouseLeftButtonDown += (s, e) => this.DragMove();
         }
     }
 }

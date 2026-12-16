@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\IMTC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|c:\\users\\user\\source\\repos\\imtc\\imtc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|solutionrelative:imtc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|c:\\users\\user\\source\\repos\\imtc\\imtc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|solutionrelative:imtc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|c:\\users\\user\\source\\repos\\imtc\\imtc\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|solutionrelative:imtc\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|c:\\users\\user\\source\\repos\\imtc\\imtc\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFAE7DBD-3423-4B10-A9C6-FDE2D752E474}|IMTC\\IMTC.csproj|solutionrelative:imtc\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9b96d899-3214-4b6f-a8b9-182d4bc2f76f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\App.xaml",
+              "RelativeDocumentMoniker": "IMTC\\App.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\App.xaml",
+              "RelativeToolTip": "IMTC\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-16T17:03:13.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "IMTC\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\AssemblyInfo.cs",
+              "RelativeToolTip": "IMTC\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:03:12.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "IMTC\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\MainWindow.xaml",
+              "RelativeToolTip": "IMTC\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-16T17:02:51.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "IMTC\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\IMTC\\IMTC\\MainWindow.xaml.cs",
+              "RelativeToolTip": "IMTC\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:02:50.127Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
